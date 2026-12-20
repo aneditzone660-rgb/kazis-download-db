@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">KazisTube</string>
+    <string name="brand_by">by KazisMods</string>
+    <string name="notif_channel_downloads">KazisTube Downloads</string>
+    <string name="notif_channel_downloads_desc">Shows progress and completion status for active downloads</string>
+    <string name="notif_downloading_title">Downloading %1$d item(s)</string>
+    <string name="notif_completed_title">Download Complete</string>
+    <string name="notif_failed_title">Download Failed</string>
+    <string name="notif_action_pause">Pause</string>
+    <string name="notif_action_resume">Resume</string>
+    <string name="notif_action_cancel">Cancel</string>
+</resources>

@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">KazisTube</string>
+    <string name="brand_by">KazisMods নির্মিত</string>
+    <string name="notif_channel_downloads">KazisTube ডাউনলোড</string>
+    <string name="notif_channel_downloads_desc">চলমান ডাউনলোডের অগ্রগতি এবং সমাপ্তির তথ্য দেখায়</string>
+    <string name="notif_downloading_title">%1$dটি ফাইল ডাউনলোড হচ্ছে</string>
+    <string name="notif_completed_title">ডাউনলোড সম্পন্ন হয়েছে</string>
+    <string name="notif_failed_title">ডাউনলোড ব্যর্থ হয়েছে</string>
+    <string name="notif_action_pause">বিরতি</string>
+    <string name="notif_action_resume">চালিয়ে যান</string>
+    <string name="notif_action_cancel">বাতিল</string>
+</resources>

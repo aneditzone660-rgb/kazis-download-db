@@ -1,0 +1,6 @@
+{
+  "name": "KazisTube",
+  "description": "KazisTube by KazisMods: video & direct media downloader, Chromium-based web browser, download manager, and local file manager with English and Bangla support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
